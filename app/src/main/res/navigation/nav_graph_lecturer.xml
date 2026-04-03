@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph_lecturer"
+    app:startDestination="@id/attachmentsFragmentLecturer">
+
+    <fragment
+        android:id="@+id/attachmentsFragmentLecturer"
+        android:name="com.example.attachmentapplication.lecturer.AttachmentsFragmentLecturer"
+        android:label="Attachments">
+        <action
+            android:id="@+id/action_attachmentsFragmentLecturer_to_accountFragmentLecturer"
+            app:destination="@id/accountFragmentLecturer" />
+        <action
+            android:id="@+id/action_attachmentsFragmentLecturer_to_notificationsFragmentLecturer"
+            app:destination="@id/notificationsFragmentLecturer" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/accountFragmentLecturer"
+        android:name="com.example.attachmentapplication.lecturer.AccountFragmentLecturer"
+        android:label="Account">
+        <action
+            android:id="@+id/action_accountFragmentLecturer_to_attachmentsFragmentLecturer"
+            app:destination="@id/attachmentsFragmentLecturer" />
+        <action
+            android:id="@+id/action_accountFragmentLecturer_to_notificationsFragmentLecturer"
+            app:destination="@id/notificationsFragmentLecturer" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/notificationsFragmentLecturer"
+        android:name="com.example.attachmentapplication.lecturer.NotificationsFragmentLecturer"
+        android:label="Support">
+        <action
+            android:id="@+id/action_notificationsFragmentLecturer_to_attachmentsFragmentLecturer"
+            app:destination="@id/attachmentsFragmentLecturer" />
+        <action
+            android:id="@+id/action_notificationsFragmentLecturer_to_accountFragmentLecturer"
+            app:destination="@id/accountFragmentLecturer" />
+    </fragment>
+</navigation>

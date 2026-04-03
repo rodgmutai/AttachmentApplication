@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@drawable/background3"
+    tools:context=".student.EditDetailsActivity">
+
+    <!-- Town Label -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Town"
+        android:textColor="@android:color/black"
+        android:textSize="16sp"/>
+
+    <!-- Town Input -->
+    <EditText
+        android:id="@+id/editTextTown"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter your town"/>
+
+    <!-- County Label -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="County"
+        android:textColor="@android:color/black"
+        android:textSize="16sp"
+        android:layout_marginTop="16dp"/>
+
+    <!-- County Input -->
+    <EditText
+        android:id="@+id/editTextCounty"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter your county"/>
+
+    <!-- Company Name Label -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Company Name"
+        android:textColor="@android:color/black"
+        android:textSize="16sp"
+        android:layout_marginTop="16dp"/>
+
+    <!-- Company Name Input -->
+    <EditText
+        android:id="@+id/editTextCompanyName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter your company name"/>
+
+    <!-- Location Label -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Location"
+        android:textColor="@android:color/black"
+        android:textSize="16sp"
+        android:layout_marginTop="16dp"/>
+
+    <!-- Location Input -->
+    <EditText
+        android:id="@+id/editTextLocation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter your location"/>
+
+    <!-- Save Button -->
+    <Button
+        android:id="@+id/buttonSave"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:layout_marginLeft="108dp"
+        android:backgroundTint="@color/colorPrimary"
+        android:text="Save"
+        android:minHeight="48dp"
+        android:padding="16dp"/>
+
+</LinearLayout>

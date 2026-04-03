@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+<item
+    android:id="@+id/dashboardFragment"
+    android:title="Dashboard"
+    android:visible="true"
+    android:icon="@drawable/baseline_dashboard_24" />
+<item
+    android:id="@+id/attachmentsFragment"
+    android:title="Attachments"
+    android:visible="true"
+    android:icon="@drawable/baseline_dashboard_24" />
+<item
+    android:id="@+id/notificationsFragment"
+    android:title="Support"
+    android:visible="true"
+    android:icon="@drawable/baseline_insert_support_24" />
+<item
+    android:id="@+id/accountFragment"
+    android:title="Account"
+    android:visible="true"
+    android:icon="@drawable/baseline_account_box_24" />
+</menu>

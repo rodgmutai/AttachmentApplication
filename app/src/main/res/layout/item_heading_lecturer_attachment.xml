@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/layout/item_lecturer_attachment.xml -->
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+  android:background="@color/colorPrimary"
+    android:padding="8dp">
+
+    <TextView
+
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:textStyle="bold|italic"
+        android:layout_height="wrap_content"
+        android:textColor="@color/white"
+        android:text="@string/companyname"/>
+
+    <TextView
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:textStyle="bold|italic"
+        android:layout_height="wrap_content"
+        android:textColor="@color/white"
+        android:text="@string/county"/>
+
+    <TextView
+
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:textStyle="bold|italic"
+        android:layout_height="wrap_content"
+        android:textColor="@color/white"
+        android:text="@string/town"/>
+
+    <TextView
+
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:textStyle="bold|italic"
+        android:layout_height="wrap_content"
+        android:textColor="@color/white"
+        android:text="@string/location"/>
+
+    <TextView
+
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:textStyle="bold|italic"
+        android:textColor="@color/white"
+        android:layout_height="wrap_content"
+        android:text="@string/regno"/>
+
+    <TextView
+
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:textStyle="bold|italic"
+        android:textColor="@color/white"
+        android:layout_height="wrap_content"
+        android:text="@string/status"/>
+
+    <TextView
+
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:textStyle="bold|italic"
+        android:textColor="@color/white"
+        android:layout_height="wrap_content"
+        android:text="map"/>
+</LinearLayout>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "195295153298",
+    "project_id": "attachment-application-ac460",
+    "storage_bucket": "attachment-application-ac460.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:195295153298:android:0c431e16dce36bb0426a4b",
+        "android_client_info": {
+          "package_name": "com.example.attachmentapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC_nVy8AfSFETcWXrvXfLHP7S4itRyY9K0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

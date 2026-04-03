@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background3"
+    tools:context=".admin.AssignmentActivity">
+
+
+    <TextView
+        android:id="@+id/textViewSelectedStudents"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Selected Students:"
+        android:textSize="18sp"
+        android:layout_marginTop="16dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="16dp" />
+
+
+
+    <!-- Lecturer Spinner -->
+    <Spinner
+        android:id="@+id/spinnerLecturer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/textViewSelectedStudents"
+        android:layout_marginTop="8dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="16dp"
+        android:layout_marginBottom="8dp"
+      android:backgroundTint="@color/colorPrimary"
+        />
+
+    <!-- Save Button -->
+    <Button
+        android:id="@+id/buttonSave"
+        android:layout_width="wrap_content"
+        android:layout_height="60dp"
+
+        android:layout_below="@id/spinnerLecturer"
+
+
+
+        android:layout_marginStart="129dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginTop="93dp"
+        android:layout_marginEnd="123dp"
+        android:backgroundTint="@color/colorPrimary"
+        android:layout_marginRight="16dp"
+        android:layout_marginBottom="490dp"
+        android:text="Save Assignment" />
+
+</RelativeLayout>

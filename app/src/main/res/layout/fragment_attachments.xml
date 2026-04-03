@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@drawable/background3"
+    tools:context=".student.AttachmentsFragment">
+
+    <TextView
+        android:id="@+id/textViewCompanyName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/company_name"/>
+
+    <TextView
+        android:id="@+id/textViewCounty"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/county"/>
+
+    <TextView
+        android:id="@+id/textViewTown"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Town:"/>
+
+    <TextView
+        android:id="@+id/textViewLocation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Location:"/>
+
+
+    <Button
+        android:id="@+id/buttonEditDetails"
+        android:layout_width="wrap_content"
+        android:backgroundTint="@color/colorPrimary"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="96dp"
+        android:text="@string/edit_details"/>
+
+    <Button
+        android:id="@+id/btnLocation"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:layout_marginLeft="96dp"
+        android:backgroundTint="@color/colorPrimary"
+        android:text="Pin Location" />
+
+
+</LinearLayout>

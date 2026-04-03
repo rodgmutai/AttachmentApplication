@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph_admin"
+    app:startDestination="@id/attachmentsAdminFragment"
+    tools:ignore="InvalidNavigation">
+
+    <fragment
+        android:id="@+id/attachmentsAdminFragment"
+        android:name="com.example.attachmentapplication.admin.AttachmentsAdminFragment"
+        android:label="Attachments">
+        <action
+            android:id="@+id/action_attachmentsFragmentAdmin_to_accountFragmentAdmin"
+            app:destination="@id/accountFragmentAdmin" />
+        <action
+            android:id="@+id/action_attachmentsAdminFragment_to_studentFragmentAdmin"
+            app:destination="@id/studentFragmentAdmin" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/accountFragmentAdmin"
+        android:name="com.example.attachmentapplication.admin.AccountFragmentAdmin"
+        android:label="Assessments">
+        <action
+            android:id="@+id/action_accountFragmentAdmin_to_attachmentsAdminFragment"
+            app:destination="@id/attachmentsAdminFragment" />
+        <action
+            android:id="@+id/action_accountFragmentAdmin_to_lecturerFragmentAdmin"
+            app:destination="@id/lecturerFragmentAdmin" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/studentFragmentAdmin"
+        android:name="com.example.attachmentapplication.admin.StudentFragmentAdmin"
+        android:label="Students">
+        <action
+            android:id="@+id/action_studentFragmentAdmin_to_attachmentsAdminFragment"
+            app:destination="@id/attachmentsAdminFragment" />
+        <action
+            android:id="@+id/action_studentFragmentAdmin_to_accountFragmentAdmin"
+            app:destination="@id/accountFragmentAdmin" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/lecturerFragmentAdmin"
+        android:name="com.example.attachmentapplication.admin.LecturerFragmentAdmin"
+        android:label="Lecturers">
+        <action
+            android:id="@+id/action_lecturerFragmentAdmin_to_attachmentsAdminFragment"
+            app:destination="@id/attachmentsAdminFragment" />
+        <action
+            android:id="@+id/action_lecturerFragmentAdmin_to_studentFragmentAdmin"
+            app:destination="@id/studentFragmentAdmin" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/supportFragmentAdmin"
+        android:name="com.example.attachmentapplication.admin.SupportFragmentAdmin"
+        android:label="Support">
+        <action
+            android:id="@+id/action_supportFragmentAdmin_to_attachmentsAdminFragment"
+            app:destination="@id/attachmentsAdminFragment" />
+        <action
+            android:id="@+id/action_supportFragmentAdmin_to_accountFragmentAdmin"
+            app:destination="@id/accountFragmentAdmin" />
+
+    </fragment>
+</navigation>
